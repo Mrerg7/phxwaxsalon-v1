@@ -12,7 +12,7 @@ const {
   title = 'phxwax.salon | Premium Domain for Sale | PHX Wax Salon',
   description = 'phxwax.salon for sale — premium Phoenix Brazilian wax domain. Exact-match local intent for salon, spa & beauty brands. Make an offer via escrow-protected transfer. Contact sales@desertrich.com.',
   ogImage = 'https://phxwax.salon/og-image.svg',
-  canonical = 'https://phxwax.salon/',
+  canonical = 'https://phxwax.salon/'
 } = Astro.props;
 
 const siteName = 'PHX Wax Salon';
@@ -157,21 +157,13 @@ const dateModified = '2026-10-03';
     <!-- Structured Data: Product (domain name for sale) — mirrors visible acquisition section -->
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "Product",
+      "@type": "Thing",
       "@id": "https://phxwax.salon/#domain-product",
       "name": "phxwax.salon — Premium Domain for Sale",
       "description": "Premium exact-match domain for a Phoenix Brazilian wax salon, spa, or beauty brand. Escrow-protected transfer. Serious inquiries: sales@desertrich.com.",
       "url": "https://phxwax.salon/#acquisition",
-      "brand": { "@type": "Brand", "name": "PHX Wax Salon" },
       "category": "Domain Name",
-      "image": ogImage,
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "url": "https://phxwax.salon/#acquisition",
-        "seller": { "@id": "https://phxwax.salon/#org" }
-      }
+      "image": ogImage
     })} />
 
     <!-- Structured Data: FAQPage — MUST match visible #faq content -->
